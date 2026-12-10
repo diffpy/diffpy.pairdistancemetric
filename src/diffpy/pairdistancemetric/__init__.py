@@ -12,7 +12,12 @@
 # See LICENSE.rst for license information.
 #
 ##############################################################################
-"""A distance metric between two distance lists between pairs of point-sets"""
+"""A distance metric between two distance lists between pairs of point-
+sets."""
+
+from diffpy.pairdistancemetric.metric_functions import (  # noqa
+    get_approximating_function_parameters_optimized,
+)
 
 # package version
 from diffpy.pairdistancemetric.version import __version__  # noqa
